@@ -1,0 +1,12 @@
+{
+    "system_info": {
+        "version": "1.0.0",
+        "name": "MOXSHELL",
+        "author": "Aakil Ahamed",
+        "email": "aakilahamed2005@gmail.com",
+        "os": "Windows"
+    },
+    "THEME": {
+        "ORANGE": "#ff4b0c"
+    }
+}
